@@ -1,0 +1,167 @@
+
+.viva-page {
+  min-height: 100vh;
+  padding: 30px;
+  color: #292354;
+  background: linear-gradient(135deg, #f4f0ff, #fff 60%, #eeeaff);
+  font-family: inherit;
+}
+
+.viva-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 28px;
+}
+
+.viva-back {
+  padding: 11px 16px;
+  border: 1px solid #ddd5ff;
+  border-radius: 10px;
+  background: white;
+  color: #6045d8;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.viva-tag,
+.viva-kicker {
+  color: #7553df;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.viva-hero {
+  padding: 32px;
+  border-radius: 22px;
+  color: white;
+  background: linear-gradient(120deg, #40318d, #8650e9);
+  box-shadow: 0 12px 30px #5942a326;
+}
+
+.viva-kicker {
+  color: #e6dcff;
+}
+
+.viva-hero h1 {
+  margin: 14px 0;
+  font-size: clamp(28px, 4vw, 42px);
+}
+
+.viva-hero p {
+  max-width: 650px;
+  line-height: 1.7;
+  color: #f0eaff;
+}
+
+.viva-form,
+.viva-question {
+  margin-top: 22px;
+  padding: 25px;
+  border: 1px solid #e3dcff;
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 8px 25px #40318d0b;
+}
+
+.viva-form label {
+  display: block;
+  margin: 16px 0 8px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.viva-form input,
+.viva-form select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px;
+  border: 1px solid #dcd4f7;
+  border-radius: 10px;
+  background: #fbfaff;
+  color: #292354;
+  font: inherit;
+}
+
+.viva-start {
+  margin-top: 20px;
+  padding: 14px 20px;
+  border: 0;
+  border-radius: 11px;
+  color: white;
+  background: linear-gradient(100deg, #6845e8, #9b4dde);
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.viva-form .viva-start {
+  width: 100%;
+}
+
+.viva-questions {
+  margin-top: 28px;
+}
+
+.viva-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.viva-summary h2 {
+  margin-bottom: 5px;
+}
+
+.viva-summary p {
+  color: #716b8e;
+}
+
+.viva-summary span {
+  padding: 9px 13px;
+  border-radius: 20px;
+  background: #eae4ff;
+  color: #6246cc;
+  font-weight: 700;
+}
+
+.viva-question h3 {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.viva-question button {
+  margin-top: 8px;
+  padding: 9px 13px;
+  border: 1px solid #ddd3ff;
+  border-radius: 9px;
+  background: #f7f4ff;
+  color: #6246cc;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.viva-answer {
+  margin-top: 16px;
+  padding: 15px;
+  border-left: 4px solid #8a60ed;
+  border-radius: 8px;
+  background: #f7f4ff;
+  line-height: 1.7;
+}
+
+@media (max-width: 600px) {
+  .viva-page {
+    padding: 16px;
+  }
+
+  .viva-hero,
+  .viva-form,
+  .viva-question {
+    padding: 20px;
+  }
+}
